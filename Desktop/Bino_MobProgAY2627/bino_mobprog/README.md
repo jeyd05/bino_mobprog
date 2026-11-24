@@ -7,3 +7,6 @@ Laboratory 0: Discussion
 For setting up Flutter to the device and personal Visual Code Studio. I haven't encountered much problem or had a hurdle with initialization of the Android SDK licenses via flutter doctor because it is already set up. I only needed to update the flutter to the current version, as well as configuring the variable path to the environment and as well as at the CLI if the flutter is running, and no issues are found. 
  
 Finishing the task helps me to understand and learn the basics of flutter language in general and pushing the flutter code to git hub repository and aim for the target objectives throughout the lesson. 
+
+Laboratory 1: Discussion
+In `newsfeed_card.dart`, I used `hasImage` to control whether an image appears in a post. When it is set to true, the image will be displayed, but when it is false, the image section will be hidden. I also added the  as the default whenever no image path is provided. If the image fails to load, a placeholder with an icon and text will appear instead. I created separate widgets for the user's profile picture and the love button that updates the heart count. Lastly, I used `flutter_screenutil` to make sure the sizes adjust properly to different screen sizes.
