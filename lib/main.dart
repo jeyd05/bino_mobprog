@@ -1,12 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'screens/home_screen.dart';
-import 'screens/newsfeed_screen.dart';
+import 'package:bino_mobprog/constants.dart';
+import 'package:bino_mobprog/screens/home_screen.dart';
+import 'package:bino_mobprog/screens/newsfeed_screen.dart';
+import 'package:bino_mobprog/screens/notification_screen.dart';
 
-void main() => runApp(const BinoFacebook());
+void main() {
+  runApp(const Facebook());
+}
 
-class BinoFacebook extends StatelessWidget {
-  const BinoFacebook({super.key});
+class Facebook extends StatelessWidget {
+  const Facebook({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -17,10 +21,19 @@ class BinoFacebook extends StatelessWidget {
       builder: (_, child) {
         return MaterialApp(
           debugShowCheckedModeBanner: false,
-          title: 'Facebook Replication',
+          title: 'Facebook',
+
+          theme: ThemeData(
+            colorScheme: ColorScheme.fromSeed(
+              seedColor: FB_PRIMARY,
+            ),
+          ),
+
           initialRoute: '/home',
+
           routes: {
             '/newsfeed': (context) => const NewsFeedScreen(),
+            '/notification': (context) => const NotificationScreen(),
             '/home': (context) => const HomeScreen(),
           },
         );
