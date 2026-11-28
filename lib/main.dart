@@ -21,7 +21,7 @@ class Facebook extends StatelessWidget {
       builder: (_, child) {
         return MaterialApp(
           debugShowCheckedModeBanner: false,
-          title: 'Facebook',
+          title: 'pacebuk',
 
           theme: ThemeData(
             colorScheme: ColorScheme.fromSeed(
