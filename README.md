@@ -15,3 +15,4 @@ Laboratory 2: Dicussion
 Personally, this laboratory gives me a hard time doing. First with running flutter at the emulator- the updates doesn't show up specially with the 'notification_screen.dart, and 'home_screen.dart'. After configuring the situation and problem arises with the code, I add the image and avatar that is necesarry for the activity needs.
 
 Laboratory 3: Discussion
+I integrated reusable widgets (`CustomButton`, `CustomInfo`, `CustomText`, and `PostCard`) from `lib/widgets/` into screens under `lib/screens/` by passing screen-specific data and callbacks—reusing `PostCard` for feed and profile posts, `CustomInfo` for the `About` tab and notifications, and `GridView` for the `Photos` tab. Main challenges were nested project paths, missing/unconfigured image assets, and Windows build/policy blocks, which I resolved by targeting the right project folder, configuring `pubspec.yaml` and assets, adding image fallbacks, and verifying with `flutter analyze`.
