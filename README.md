@@ -22,4 +22,5 @@ Laboratory 3: Discussion
 I integrated reusable widgets (`CustomButton`, `CustomInfo`, `CustomText`, and `PostCard`) from `lib/widgets/` into screens under `lib/screens/` by passing screen-specific data and callbacks—reusing `PostCard` for feed and profile posts, `CustomInfo` for the `About` tab and notifications, and `GridView` for the `Photos` tab. Main challenges were nested project paths, missing/unconfigured image assets, and Windows build/policy blocks, which I resolved by targeting the right project folder, configuring `pubspec.yaml` and assets, adding image fallbacks, and verifying with `flutter analyze`.
 
 Laboratory 4: Disscussion
+
 I used Navigator.push with MaterialPageRoute to open the DetailScreen. The screen is created where the user taps, so I can pass the values directly to it. With named routes, the routes are listed once in the MaterialApp and opened using Navigator.pushNamed, but the values are passed as arguments, which are harder to handle. Since my DetailScreen needs many values, MaterialPageRoute was easier.
