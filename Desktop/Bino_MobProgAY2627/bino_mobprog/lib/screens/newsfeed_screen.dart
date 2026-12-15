@@ -9,7 +9,7 @@ class NewsFeedScreen extends StatelessWidget {
       'userName': 'Karlito',
       'postContent': 'Wazzup facebook!',
       'numOfLikes': 10094,
-      'date': 'October 11, 1969',
+      'date': 'October 11, 2005',
       'hasImage': false,
       'imagePath': null,
       'avatarPath': 'assets/images/jose.png',
@@ -29,7 +29,7 @@ class NewsFeedScreen extends StatelessWidget {
       'numOfLikes': 320,
       'date': 'November 22, 2026',
       'hasImage': true,
-      'imagePath': 'assets/images/sophia.png',
+      'imagePath': 'assets/images/bebe.png',
       'avatarPath': null,
     },
     {

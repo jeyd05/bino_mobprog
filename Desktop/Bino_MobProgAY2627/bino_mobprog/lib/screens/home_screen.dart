@@ -48,7 +48,7 @@ class _HomeScreenState extends State<HomeScreen> {
           NavigationDestination(
             icon: Icon(Icons.notifications_outlined),
             selectedIcon: Icon(Icons.notifications),
-            label: 'Alerts',
+            label: 'Notifications',
           ),
         ],
       ),
